@@ -5,9 +5,6 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Future+Software+Developer;DAM+Student;Java+%7C+SQL+%7C+HTML+%7C+CSS;Interested+in+Programming+and+Data)](https://git.io/typing-svg)
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3J3dzJ4ZzR6NHJ0Mmt6am54eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHgmZXA9XYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKVUn7iM8FMEU24/giphy.gif" width="200px">
-
-</div>
 
 ---
 
